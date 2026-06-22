@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 장애학생 스포츠체험 가족캠프 참가신청서 — 워드 파일</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "맑은 고딕", sans-serif;
+    background: #f5f6f8;
+    color: #2a2d33;
+    line-height: 1.6;
+    padding: 24px 16px;
+    min-height: 100vh;
+  }
+  .container { max-width: 720px; margin: 0 auto; }
+  .header {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a1d21;
+  }
+  .header .subtitle { color: #6b7280; font-size: 14px; }
+  .card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+  .card h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #1a1d21;
+  }
+  .card p {
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 8px;
+  }
+  .card ul {
+    margin: 8px 0 0 20px;
+    color: #4b5563;
+    font-size: 14px;
+  }
+  .card li { margin: 4px 0; }
+  .btn-download {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    margin: 24px 0 12px;
+    transition: background 0.2s;
+  }
+  .btn-download:hover { background: #1d4ed8; }
+  .btn-download:disabled { background: #9ca3af; cursor: not-allowed; }
+  .status {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 8px;
+    min-height: 18px;
+  }
+  .status.success { color: #16a34a; font-weight: 600; }
+  .status.error { color: #dc2626; font-weight: 600; }
+  .notice {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 13px;
+    color: #78350f;
+    line-height: 1.7;
+  }
+  .notice strong { color: #78350f; }
+  .email {
+    display: inline-block;
+    background: #fff;
+    border: 1px solid #fcd34d;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-weight: 700;
+    color: #b91c1c;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>2026 장애학생 스포츠체험 가족캠프</h1>
+    <div class="subtitle">참가신청서 — 워드(.docx) 파일 다운로드</div>
+  </div>
+
+  <div class="card">
+    <h2>📄 워드 파일로 작성하기</h2>
+    <p>아래 버튼을 누르면 워드(.docx) 파일이 다운로드됩니다. 워드/한글 프로그램에서 열어 직접 작성하시거나, 인쇄 후 손글씨로 작성하실 수 있습니다.</p>
+    <ul>
+      <li>장애학생 빈 양식 3명분, 동반 가족 빈 양식 3명분, 자원봉사자 빈 양식 2명분이 포함되어 있습니다.</li>
+      <li>필요한 만큼만 작성하시고, 양식이 부족하면 해당 부분을 복사해서 추가하시면 됩니다.</li>
+      <li>체크 표시는 ☐ → ■ 또는 ☑ 로 바꿔주세요. (워드에서는 글자 위에 덮어쓰기 가능)</li>
+    </ul>
+  </div>
+
+  <button class="btn-download" id="downloadBtn" onclick="generateDocx()">
+    📥 워드 파일(.docx) 다운로드
+  </button>
+  <div class="status" id="status"></div>
+
+  <div class="card">
+    <h2>📌 제출 방법</h2>
+    <p>작성 완료 후 본 파일과 함께 <strong>복지카드 사본 등 증빙자료</strong>를 첨부하여 아래 이메일로 보내주세요.</p>
+    <p style="text-align:center; margin-top:12px;">
+      <span class="email">📧 blueses27@naver.com</span>
+    </p>
+  </div>
+
+  <div class="notice">
+    <strong>💡 안내</strong><br>
+    • 워드 파일이 한글(HWP) 프로그램에서 깨지면, 한글에서 '파일 → 불러오기 → 워드 문서(.docx)' 로 열어주세요.<br>
+    • 모바일 사용자도 다운로드 후 모바일 워드 앱이나 한컴오피스 모바일에서 열어 작성할 수 있습니다.<br>
+    • 작성이 어려운 경우 웹앱 신청서를 이용해주세요.
+  </div>
+
+</div>
+
+<script>
+function setStatus(msg, type = '') {
+  const el = document.getElementById('status');
+  el.textContent = msg;
+  el.className = 'status ' + type;
+}
+
+window.addEventListener('load', () => {
+  if (!window.JSZip) {
+    setStatus('❗ ZIP 라이브러리를 불러오지 못했습니다. 인터넷 연결을 확인하고 새로고침해주세요.', 'error');
+    document.getElementById('downloadBtn').disabled = true;
+  }
+});
+
+/* =========================================================
+   OOXML 직접 생성 (JSZip 사용)
+   .docx = ZIP 안에 [Content_Types].xml, _rels/.rels, word/document.xml
+   ========================================================= */
+
+const FONT = "맑은 고딕";
+
+function esc(s) {
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
+// Run = 텍스트 단위 (포맷팅 옵션 포함)
+function r(text, opts) {
+  opts = opts || {};
+  const props = [];
+  props.push('<w:rFonts w:ascii="' + FONT + '" w:eastAsia="' + FONT + '" w:hAnsi="' + FONT + '" w:cs="' + FONT + '"/>');
+  if (opts.bold) { props.push('<w:b/>'); props.push('<w:bCs/>'); }
+  if (opts.italic) { props.push('<w:i/>'); props.push('<w:iCs/>'); }
+  if (opts.size) {
+    const half = opts.size * 2; // pt → half-points
+    props.push('<w:sz w:val="' + half + '"/>');
+    props.push('<w:szCs w:val="' + half + '"/>');
+  }
+  if (opts.color) props.push('<w:color w:val="' + opts.color + '"/>');
+  const rPr = '<w:rPr>' + props.join('') + '</w:rPr>';
+
+  // 줄바꿈 처리
+  const lines = String(text).split('\n');
+  let body = '';
+  for (let i = 0; i < lines.length; i++) {
+    body += '<w:t xml:space="preserve">' + esc(lines[i]) + '</w:t>';
+    if (i < lines.length - 1) body += '<w:br/>';
+  }
+  return '<w:r>' + rPr + body + '</w:r>';
+}
+
+// Paragraph
+function p(content, opts) {
+  opts = opts || {};
+  const props = [];
+  if (opts.align) props.push('<w:jc w:val="' + opts.align + '"/>');
+  if (opts.before !== undefined || opts.after !== undefined || opts.line) {
+    let s = '<w:spacing';
+    if (opts.before !== undefined) s += ' w:before="' + opts.before + '"';
+    if (opts.after !== undefined) s += ' w:after="' + opts.after + '"';
+    if (opts.line) s += ' w:line="' + opts.line + '" w:lineRule="auto"';
+    s += '/>';
+    props.push(s);
+  }
+  if (opts.shading) props.push('<w:shd w:val="clear" w:color="auto" w:fill="' + opts.shading + '"/>');
+  if (opts.indent) props.push('<w:ind w:left="' + opts.indent + '"/>');
+  if (opts.border) {
+    let b = '<w:pBdr>';
+    const sides = ['top','bottom','left','right'];
+    for (const side of sides) {
+      if (opts.border[side]) {
+        const bb = opts.border[side];
+        b += '<w:' + side + ' w:val="' + (bb.style||'single') + '" w:sz="' + (bb.size||6) + '" w:space="' + (bb.space||1) + '" w:color="' + (bb.color||'000000') + '"/>';
+      }
+    }
+    b += '</w:pBdr>';
+    props.push(b);
+  }
+  if (opts.pageBreakBefore) props.push('<w:pageBreakBefore/>');
+
+  const pPr = props.length ? '<w:pPr>' + props.join('') + '</w:pPr>' : '';
+  const runs = Array.isArray(content) ? content.join('') : content;
+  return '<w:p>' + pPr + runs + '</w:p>';
+}
+
+/* ===== 컨텐츠 헬퍼 ===== */
+function emptyP() { return p(''); }
+
+function titleP(text) {
+  return p([r(text, { bold: true, size: 18 })], { align: 'center', before: 200, after: 100 });
+}
+
+function subtitleP(text) {
+  return p([r(text, { size: 10, color: '666666' })], { align: 'center', after: 400 });
+}
+
+function sectionTitle(text) {
+  return p(
+    [r(text, { bold: true, size: 14, color: 'FFFFFF' })],
+    { shading: '1F2937', before: 500, after: 200, indent: 100 }
+  );
+}
+
+function subHeader(text) {
+  return p(
+    [r(text, { bold: true, size: 12, color: '1A1D21' })],
+    {
+      before: 300, after: 150,
+      border: { bottom: { color: '9CA3AF', size: 6, space: 3 } }
+    }
+  );
+}
+
+function minorHeader(text) {
+  return p([r(text, { bold: true, size: 11 })], { before: 200, after: 100 });
+}
+
+function plain(text, opts) {
+  return p([r(text, opts || {})], { before: 60, after: 60 });
+}
+
+function field(label, blanks) {
+  blanks = blanks || 60;
+  return p([
+    r(label + '  ', { bold: true }),
+    r('_'.repeat(blanks))
+  ], { before: 120, after: 120 });
+}
+
+function field2(l1, b1, l2, b2) {
+  return p([
+    r(l1 + '  ', { bold: true }),
+    r('_'.repeat(b1) + '          '),
+    r(l2 + '  ', { bold: true }),
+    r('_'.repeat(b2))
+  ], { before: 120, after: 120 });
+}
+
+function checkboxes(label, options) {
+  const runs = [];
+  if (label) runs.push(r(label + ':  ', { bold: true }));
+  for (const opt of options) {
+    runs.push(r('☐ ' + opt + '    '));
+  }
+  return p(runs, { before: 80, after: 80 });
+}
+
+function blankLines(label, lines) {
+  lines = lines || 3;
+  const arr = [p([r(label, { bold: true })], { before: 120, after: 80 })];
+  for (let i = 0; i < lines; i++) {
+    arr.push(p([r('_'.repeat(90))], { before: 80, after: 80 }));
+  }
+  return arr;
+}
+
+function info(text) {
+  return p([r(text, { italic: true, size: 9, color: '6B7280' })], { before: 60, after: 60 });
+}
+
+function bullet(text, bold) {
+  return p([r('•  ' + text, { bold: !!bold })], { before: 60, after: 60, indent: 240 });
+}
+
+function para(text) {
+  return p([r(text, { size: 10 })], { before: 80, after: 80 });
+}
+
+/* =========================================================
+   본문 빌더
+   ========================================================= */
+function buildBody() {
+  const parts = [];
+
+  // 표지
+  parts.push(titleP('2026 장애학생 스포츠체험 가족캠프 참가신청서'));
+  parts.push(subtitleP('2026. 8. 10(월) ~ 8. 11(화)  ·  경기도청소년수련원 (안산 선감도)'));
+
+  // 작성 안내
+  parts.push(minorHeader('■ 작성 안내'));
+  parts.push(bullet('본 신청서는 워드/한글에서 직접 작성하시거나, 인쇄 후 손글씨로 작성하실 수 있습니다.'));
+  parts.push(bullet('작성 완료 후 이메일(blueses27@naver.com)로 보내주세요.'));
+  parts.push(bullet('복지카드 사본 등 증빙자료도 함께 첨부해주세요.', true));
+  parts.push(bullet('장애학생·동반 가족·자원봉사자는 필요한 인원만큼만 작성하시면 됩니다.'));
+  parts.push(emptyP());
+  parts.push(field('작성일자:', 40));
+
+  // ===== 1. 보호자 정보 =====
+  parts.push(sectionTitle('1. 가족 대표(보호자) 정보'));
+  parts.push(field('보호자 성명:', 60));
+  parts.push(field('연락처(휴대전화):', 50));
+  parts.push(field('거주지(시·군):', 60));
+  parts.push.apply(parts, blankLines('주소(도로명 + 상세주소):', 2));
+  parts.push(checkboxes('참가 총 인원', ['2명','3명','4명']));
+  parts.push(checkboxes('그 중 장애학생 수', ['1명','2명','3명','4명']));
+  parts.push(info('※ 한 가족당 최대 4명까지 신청 가능합니다. (숙소가 4인실 기준)'));
+  parts.push.apply(parts, blankLines('참가 희망 사유:', 6));
+  parts.push(info('※ 캠프 장소는 안산 선감도입니다. 가족이 함께 1박 2일을 보내며 어떤 것을 하고 싶은지 자유롭게 적어주세요. 적어주신 내용은 참가자 선정 시 참고됩니다.'));
+
+  // ===== 2. 참가자 정보 =====
+  parts.push(sectionTitle('2. 참가자 정보'));
+  parts.push(info('※ 장애학생은 여러 명 신청 가능합니다.'));
+  parts.push(info('※ 장애 형제자매가 함께 참가하는 경우 우선 선정에 참고됩니다.'));
+  parts.push(info('※ 빈 양식이 부족하면 해당 부분을 복사하여 추가해주세요.'));
+  parts.push(emptyP());
+
+  for (let i = 1; i <= 3; i++) {
+    parts.push(subHeader('[ 장애학생 ' + i + ' ]'));
+    parts.push(field('성명:', 40));
+    parts.push(plain('관계: 장애학생', { bold: true }));
+    parts.push(field('주민등록번호:', 50));
+    parts.push(info('※ 복지카드 사본 등 증빙자료와 함께 보험 가입에 사용됩니다.'));
+
+    parts.push(checkboxes('복지카드상 장애유형', ['해당 없음','지적장애','자폐성장애','뇌병변장애','시각장애','청각장애','언어장애']));
+    parts.push(checkboxes('', ['지체장애','안면장애','신장장애','심장장애','간장애','호흡기장애']));
+    parts.push(checkboxes('', ['장루·요루장애','뇌전증장애','정신장애']));
+
+    parts.push(checkboxes('장애정도', ['심한 장애','심하지 않은 장애','해당 없음']));
+
+    parts.push(checkboxes('특수교육법상 장애유형', ['해당 없음','시각장애','청각장애','지적장애','자폐성장애']));
+    parts.push(checkboxes('', ['지체장애','정서·행동장애','의사소통장애','학습장애','건강장애']));
+    parts.push(checkboxes('', ['발달지체','시청각장애','중도중복장애']));
+
+    parts.push(checkboxes('학교급', ['유','초','중','고']));
+    parts.push(field2('학교명:', 40, '학년:', 10));
+    parts.push(emptyP());
+  }
+
+  for (let i = 1; i <= 3; i++) {
+    parts.push(subHeader('[ 동반 가족 ' + i + ' ]'));
+    parts.push(field('성명:', 40));
+    parts.push(checkboxes('관계', ['형제자매','부','모','조부','조모','기타']));
+    parts.push(field('기타 관계 직접 기재:', 50));
+    parts.push(field('주민등록번호:', 50));
+    parts.push(emptyP());
+  }
+
+  // ===== 3. 특성 및 지원요구 =====
+  parts.push(sectionTitle('3. 장애학생 특성 및 지원요구'));
+  parts.push(info("※ 모든 항목은 필수이며, 해당사항이 없으면 '특이사항 없음'으로 적어주세요."));
+  parts.push(info('※ 운영진이 제공할 수 있는 지원에는 한계가 있습니다. 정보를 최대한 자세히 적어주시되, 캠프에서 지원이 어려운 부분은 보호자께서 직접 준비·지원해 주셔야 할 수 있는 점 양해 부탁드립니다.'));
+
+  parts.push(minorHeader('🍚 식사 안내'));
+  parts.push(bullet('최대한 아이들이 선호하는 메뉴로 준비하겠습니다. 1박 2일 일정 특성상 모든 식이 요구를 맞추기는 어려운 점 양해 부탁드립니다.'));
+  parts.push(bullet('편식이 심하거나 꼭 먹어야 하는 음식이 있는 경우, 조미김·가루·건강기능식품·이유식 형태 등 멸균 처리되어 실온 보관이 가능한 음식은 가져오셔도 됩니다.'));
+  parts.push(bullet('상하기 쉬운 반찬이나 가정에서 조리한 음식은 식중독 위험으로 반입이 어렵습니다.'));
+  parts.push(bullet('가져오신 음식 섭취로 인해 발생하는 문제에 대해서는 운영진이 책임지기 어려운 점 참고 부탁드립니다.'));
+
+  parts.push(minorHeader('💊 약 복용 안내'));
+  parts.push(bullet('복용 중인 약이 있다면 보호자께서 미리 챙겨 오시고, 복용 시간·방법을 직접 잘 챙겨주시기 바랍니다.'));
+
+  parts.push(emptyP());
+
+  for (let i = 1; i <= 3; i++) {
+    parts.push(subHeader('[ 장애학생 ' + i + '  —  성명: ___________________________ ]'));
+
+    parts.push(p([r('이동성', { bold: true })], { before: 120, after: 80 }));
+    parts.push(checkboxes('', ['제한 없이 걷는다']));
+    parts.push(checkboxes('', ['걷지만 제한적이다 (오래 걷기 어려움, 계단 시 난간 필요, 신체적 보조 필요 등)']));
+    parts.push(checkboxes('', ['손으로 잡는 보조보행기구(목발 등)를 사용하여 걷는다']));
+    parts.push(checkboxes('', ['스스로 이동 가능하나 제한적이거나(워커 사용 등) 전동휠체어를 이용한다']));
+    parts.push(checkboxes('', ['수동 휠체어를 이용하며, 다른 사람의 도움이 필요하다']));
+
+    parts.push(checkboxes('휠체어·유모차 지참 여부', ['지참','미지참']));
+    parts.push(field('지참 시 종류·크기:', 60));
+    parts.push(info('※ 휠체어 정보가 실제와 다를 시 동선 계획 및 지원에 어려움이 있습니다. 정확하게 적어주세요.'));
+
+    parts.push.apply(parts, blankLines('감각 특성 (큰 소리·빛·사람 많은 환경 등에 대한 반응):', 3));
+    parts.push(info('※ 큰 소리 차단용 헤드셋(소음 방지)은 저희가 준비합니다.'));
+
+    parts.push.apply(parts, blankLines('현재 사용 중인 감각지원도구 (예: 이어머프, 스퀴즈볼, 무게담요):', 2));
+    parts.push(info('※ 평소 사용하며 적응된 도구가 있다면 가져와 주세요. 저희도 일부 마련하겠습니다.'));
+
+    parts.push.apply(parts, blankLines('의사소통 - 표현 (구어/짧은 문장/단어 수준/몸짓·발성/AAC 등):', 2));
+    parts.push.apply(parts, blankLines('의사소통 - 수용·지시따르기 (이해 정도, 따를 수 있는 지시):', 2));
+    parts.push.apply(parts, blankLines('음식 알레르기·식이 특이사항 (알레르기, 꼭 먹어야 하거나 못 먹는 음식 등):', 2));
+    parts.push.apply(parts, blankLines('건강·기타 (경련 가능성·빈도, 기저질환, 돌발행동, 복용 중인 약 등):', 3));
+    parts.push.apply(parts, blankLines('강점·좋아하는 것 (예: 트로트 음악, 자동차 장난감, 뽀로로, 공놀이):', 2));
+    parts.push.apply(parts, blankLines('싫어하는 것 (예: 큰 박수 소리, 갑작스러운 신체 접촉, 어두운 공간):', 2));
+    parts.push.apply(parts, blankLines('기타 지원 요청 사항 (예: 점심시간 약 복용 알림 필요, 조용한 휴식공간 안내):', 2));
+    parts.push(emptyP());
+  }
+
+  // ===== 4. 자원봉사자 =====
+  parts.push(sectionTitle('4. 자원봉사자 동반 신청 (선택)'));
+  parts.push(bullet('캠프 운영에 지원인력이 많이 필요합니다. 가족 중 비장애 형제자매, 활동지원사 등이 자원봉사자로 함께 참여 가능한 경우 알려주세요.', true));
+  parts.push(bullet('자원봉사 시간이 인정됩니다.'));
+  parts.push(bullet('캠프 기간 동안 숙식이 제공됩니다.'));
+  parts.push(bullet('자원봉사자를 동반하는 가족은 선정 시 동순위일 경우 우선 선정될 수 있습니다.'));
+  parts.push(info('※ 자원봉사자 본인의 동의를 받은 후 작성해주세요.'));
+  parts.push(info('※ 자원봉사자 정보는 보험 가입 및 연락 용도로만 사용됩니다.'));
+  parts.push(emptyP());
+
+  for (let i = 1; i <= 2; i++) {
+    parts.push(subHeader('[ 자원봉사자 ' + i + ' ]'));
+    parts.push(field('성명:', 40));
+    parts.push(field('연락처:', 40));
+    parts.push(field('주민등록번호:', 50));
+    parts.push(checkboxes('관계', ['비장애 형제자매','활동지원사','가족 지인','기타']));
+    parts.push(field('기타 관계 직접 기재:', 50));
+    parts.push(emptyP());
+  }
+
+  // ===== 5. 동의 항목 =====
+  parts.push(sectionTitle('5. 동의 항목'));
+
+  // 5-1
+  parts.push(subHeader('5-1. 참가비 안내'));
+  parts.push(para('참가비는 가족당 1만원이며, 참가자 선정 이후 입금 방법이 안내됩니다.'));
+  parts.push(checkboxes('', ['위 내용을 확인하였습니다.']));
+
+  // 5-2
+  parts.push(subHeader('5-2. 개인정보 수집·이용 및 사진·영상 활용 동의'));
+  parts.push(para('개인정보보호법 제22조 및 시행령 제17조, 시행규칙 제4조 개정에 의거 귀하의 개인정보에 대해 이용 목적과 보유 기간을 알리고, 정보주체가 명확하게 인지할 수 있도록 각각의 동의사항을 구분하여 동의를 받도록 하고 있습니다. 정보의 수집·이용·제공에 동의하시는 경우 서명이 필요합니다. 개인정보처리에 대한 정보주체인 14세 미만의 학생은 법정대리인을 포함한 학부모님의 자필 서명이 필요합니다.'));
+
+  parts.push(p([
+    r('· 수집·이용·제공 목적: ', { bold: true, size: 10 }),
+    r('2026 장애학생 스포츠체험 가족캠프 참가자(장애학생 및 가족) 보험가입 및 자료 제출(광주시장애인체육회 및 경기도장애인체육회), 학생 안전 관련 연락 수단으로 활용', { size: 10 })
+  ], { before: 80, after: 80 }));
+
+  parts.push(p([
+    r('· 수집·이용·제공 항목: ', { bold: true, size: 10 }),
+    r('필수항목(고유식별정보) — 성명, 주민등록번호, 장애유형 및 정도, 연락처 등', { size: 10 })
+  ], { before: 80, after: 80 }));
+
+  parts.push(p([
+    r('· 사진·영상 촬영 및 활용: ', { bold: true, size: 10 }),
+    r('캠프 진행 중 촬영된 사진·영상은 캠프 결과보고서 작성 및 사업 홍보 자료(SNS·홈페이지·인쇄물 등)에 활용될 수 있습니다.', { size: 10 })
+  ], { before: 80, after: 80 }));
+
+  parts.push(p([
+    r('· 개인정보 보유 및 이용 기간: ', { bold: true, size: 10 }),
+    r('수집된 항목은 이용 목적 이외의 용도로 활용되지 않으며, 보유기간(가족캠프 사업 종료 시) 이후 자동 삭제 및 파기됨을 알려드립니다. (단, 사진·영상은 동의 철회 시까지 활용될 수 있습니다.)', { size: 10 })
+  ], { before: 80, after: 80 }));
+
+  parts.push(p([r('위와 같이 개인정보 수집·이용 및 사진·영상 활용에 동의하십니까? (참가를 위해 필수 동의가 필요합니다.)', { bold: true, size: 10 })], { before: 120, after: 80 }));
+
+  parts.push(checkboxes('', ['위 내용(개인정보 수집·이용 및 사진·영상 활용)에 동의합니다.']));
+
+  parts.push(minorHeader('◎ 동의자 명단 및 서명'));
+  parts.push(info('아래에 각 참가자/자원봉사자의 성명을 적고 서명해주세요. 14세 미만은 학부모님 자필 서명.'));
+  for (let i = 1; i <= 6; i++) {
+    parts.push(p([
+      r(i + '.  성명: ', { bold: true }),
+      r('_'.repeat(28) + '              '),
+      r('서명: ', { bold: true }),
+      r('_'.repeat(20) + ' (인)')
+    ], { before: 140, after: 140 }));
+  }
+
+  // 5-3
+  parts.push(subHeader('5-3. 응급상황 발생 시 의료처치에 대한 보호자 사전 동의'));
+  parts.push(para('본인은 2026 장애학생 스포츠체험 가족캠프 기간(2026.8.10.~8.11.) 중 참가자에게 응급상황이 발생할 경우, 아래 내용에 동의합니다.'));
+  parts.push(para('1. 캠프 운영진은 참가자에게 응급상황 발생 시 즉시 보호자에게 연락을 시도하며, 보호자와 연락이 닿지 않거나 응급을 요하는 경우 운영진의 판단에 따라 가까운 의료기관으로 신속히 이송할 수 있습니다.'));
+  parts.push(para('2. 지정 의료기관: 시화병원 (경기 시흥시). 위 의료기관 또는 상황에 따라 가장 가까운 응급실로 이송될 수 있습니다.'));
+  parts.push(para('3. 이송 시 운영진은 보호자가 사전에 제공한 의료 정보(복용약, 기저질환, 알레르기 등) 및 건강보험 정보를 의료진에게 전달하여 신속한 처치가 이루어지도록 협조합니다.'));
+  parts.push(para('4. 위급한 상황(의식 불명, 호흡 곤란, 심한 외상 등)에서는 119에 신고하여 응급 이송을 요청할 수 있으며, 이 경우 발생하는 119 이송 비용 및 의료비는 보호자가 부담합니다. (캠프에서 가입한 단체 상해보험으로 보장되는 범위는 보험 약관에 따릅니다.)'));
+  parts.push(para('5. 응급처치 및 의료기관 이송 과정에서 캠프 운영진의 선의의 응급조치에 대해서는 민·형사상 책임을 묻지 않습니다.'));
+  parts.push(p([r('위 내용을 충분히 이해하였으며, 응급상황 발생 시 위와 같은 조치에 동의합니다.', { bold: true, size: 10 })], { before: 120, after: 80 }));
+  parts.push(checkboxes('', ['위 내용에 동의합니다.']));
+
+  // 보호자 서명
+  parts.push(emptyP());
+  parts.push(emptyP());
+  parts.push(p([r('◎ 보호자 최종 서명', { bold: true, size: 12 })], {
+    before: 200, after: 200,
+    border: { bottom: { color: '9CA3AF', size: 6, space: 3 } }
+  }));
+  parts.push(field('보호자 성명:', 40));
+  parts.push(field('보호자 서명:', 40));
+  parts.push(p([r('작성일자:  ____ 년 ____ 월 ____ 일', { bold: true })], { before: 200, after: 200 }));
+
+  // ===== 제출 안내 =====
+  parts.push(sectionTitle('📌 제출 방법 안내'));
+  parts.push(p([r('작성을 마치셨다면, 아래 안내에 따라 보내주세요.', { bold: true, size: 11 })], { before: 100, after: 200 }));
+
+  parts.push(p([
+    r('1. ', { bold: true }),
+    r('작성 완료한 본 파일을 저장합니다.')
+  ], { before: 120, after: 120 }));
+
+  parts.push(p([
+    r('2. ', { bold: true }),
+    r('아래 자료를 '),
+    r('함께 첨부', { bold: true, color: 'B91C1C' }),
+    r('하여 이메일로 보내주세요.')
+  ], { before: 120, after: 120 }));
+
+  parts.push(bullet('작성 완료된 본 신청서 파일'));
+  parts.push(bullet('장애학생 복지카드 사본', true));
+  parts.push(bullet('기타 증빙자료 (해당 시)'));
+
+  parts.push(emptyP());
+
+  // 이메일 강조 박스
+  parts.push(p([r('📧  blueses27@naver.com', { bold: true, size: 18, color: 'B91C1C' })], {
+    align: 'center',
+    shading: 'FEF3C7',
+    before: 200, after: 200,
+    border: {
+      top:    { color: 'F59E0B', size: 12, space: 6 },
+      bottom: { color: 'F59E0B', size: 12, space: 6 },
+      left:   { color: 'F59E0B', size: 12, space: 6 },
+      right:  { color: 'F59E0B', size: 12, space: 6 }
+    }
+  }));
+
+  parts.push(emptyP());
+  parts.push(p([r('문의: 광주시장애인체육회', { size: 9, color: '6B7280' })], { align: 'center' }));
+
+  return parts.join('\n');
+}
+
+/* =========================================================
+   .docx 파일 생성 및 다운로드
+   ========================================================= */
+function generateDocx() {
+  if (!window.JSZip) {
+    setStatus('❗ ZIP 라이브러리를 불러오지 못했습니다.', 'error');
+    return;
+  }
+
+  const btn = document.getElementById('downloadBtn');
+  btn.disabled = true;
+  setStatus('워드 파일 생성 중...');
+
+  try {
+    const body = buildBody();
+
+    const documentXml =
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">\n' +
+      '<w:body>\n' + body + '\n' +
+      '<w:sectPr>' +
+        '<w:pgSz w:w="11906" w:h="16838"/>' + // A4 in twips
+        '<w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="720" w:footer="720" w:gutter="0"/>' +
+        '<w:cols w:space="708"/>' +
+      '</w:sectPr>\n' +
+      '</w:body>\n' +
+      '</w:document>';
+
+    const contentTypesXml =
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">\n' +
+      '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>\n' +
+      '<Default Extension="xml" ContentType="application/xml"/>\n' +
+      '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>\n' +
+      '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>\n' +
+      '</Types>';
+
+    const relsXml =
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">\n' +
+      '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>\n' +
+      '</Relationships>';
+
+    const docRelsXml =
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">\n' +
+      '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>\n' +
+      '</Relationships>';
+
+    const stylesXml =
+      '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+      '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">\n' +
+      '<w:docDefaults>\n' +
+      '<w:rPrDefault>\n' +
+      '<w:rPr>\n' +
+      '<w:rFonts w:ascii="' + FONT + '" w:eastAsia="' + FONT + '" w:hAnsi="' + FONT + '" w:cs="' + FONT + '"/>\n' +
+      '<w:sz w:val="22"/>\n' + // 11pt
+      '<w:szCs w:val="22"/>\n' +
+      '<w:lang w:val="ko-KR" w:eastAsia="ko-KR" w:bidi="ar-SA"/>\n' +
+      '</w:rPr>\n' +
+      '</w:rPrDefault>\n' +
+      '<w:pPrDefault>\n' +
+      '<w:pPr>\n' +
+      '<w:spacing w:after="120" w:line="312" w:lineRule="auto"/>\n' + // line height ~1.3
+      '</w:pPr>\n' +
+      '</w:pPrDefault>\n' +
+      '</w:docDefaults>\n' +
+      '</w:styles>';
+
+    const zip = new JSZip();
+    zip.file('[Content_Types].xml', contentTypesXml);
+    zip.folder('_rels').file('.rels', relsXml);
+    const wordFolder = zip.folder('word');
+    wordFolder.file('document.xml', documentXml);
+    wordFolder.file('styles.xml', stylesXml);
+    wordFolder.folder('_rels').file('document.xml.rels', docRelsXml);
+
+    zip.generateAsync({
+      type: 'blob',
+      mimeType: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+      compression: 'DEFLATE',
+      compressionOptions: { level: 6 }
+    }).then(function(blob) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = '2026_가족캠프_참가신청서.docx';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+      setStatus('✓ 다운로드가 시작되었습니다.', 'success');
+      btn.disabled = false;
+    }).catch(function(err) {
+      console.error(err);
+      setStatus('❗ 파일 생성 중 오류: ' + (err.message || err), 'error');
+      btn.disabled = false;
+    });
+
+  } catch (err) {
+    console.error(err);
+    setStatus('❗ 오류: ' + (err.message || err), 'error');
+    document.getElementById('downloadBtn').disabled = false;
+  }
+}
+</script>
+</body>
+</html>
